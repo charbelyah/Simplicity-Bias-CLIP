@@ -1,1 +1,1 @@
-# Simplicity-Bias-CLIP
+# Generalizable Deepfake Detection via Simplicity-Bias-Aware CLIP Adaptation
