@@ -70,9 +70,11 @@ torchrun --nproc_per_node=4 train.py \
 
 ## Cite This Work
 
+```bibtex
 @inproceedings{yahchouchi2026generalizable,
   title={Generalizable Deepfake Detection via Simplicity-Bias-Aware CLIP Adaptation},
   author={Yahchouchi, Charbel and Roggero, Noemi and Saroul, Laurent and Dantcheva, Antitza},
   booktitle={ICPR 2026-International Conference on Pattern Recognition},
   year={2026}
 }
+```
