@@ -40,7 +40,7 @@ python test.py \
   --test_dataset Celeb-DF-v2
 ```
 
-## 💻 Datasets and Benchmark Protocol
+## 💻 Datasets and Benchmark Acknowledgement
 
 This project is built on top of
 [DeepfakeBench](https://github.com/SCLBD/DeepfakeBench). Please refer to its
@@ -72,9 +72,11 @@ torchrun --nproc_per_node=4 train.py \
 
 ```bibtex
 @inproceedings{yahchouchi2026generalizable,
-  title={Generalizable Deepfake Detection via Simplicity-Bias-Aware CLIP Adaptation},
+  title={Generalizable deepfake detection via simplicity-bias-aware clip adaptation},
   author={Yahchouchi, Charbel and Roggero, Noemi and Saroul, Laurent and Dantcheva, Antitza},
-  booktitle={ICPR 2026-International Conference on Pattern Recognition},
-  year={2026}
+  booktitle={International Conference on Pattern Recognition},
+  pages={573--588},
+  year={2026},
+  organization={Springer}
 }
 ```

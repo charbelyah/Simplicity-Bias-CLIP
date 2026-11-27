@@ -74,9 +74,9 @@ def prepare_training_data(config):
     # Only use the blending dataset class in training
     if 'dataset_type' in config and config['dataset_type'] == 'blend':
         print("Using SBI dataset for training!")
-        train_set = SBIDataset(config, mode='train')
+        continue 
     elif 'dataset_type' in config and config['dataset_type'] == 'pair':
-        train_set = pairDataset(config, mode='train')  # Only use the pair dataset class in training
+        continue    
     else:
         train_set = DeepfakeAbstractBaseDataset(
                     config=config,
